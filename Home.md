@@ -1,41 +1,28 @@
 Use PyCAM to generate toolpaths suitable for 3-Axis CNC machining 
 ------------------------------------------------------------------
 
-You can use **svg and dxf files for 2.5D milling** and **stl files for
+- You can use **svg and dxf files for 2.5D milling** and **stl files for
 full 3-axis 3D milling!**
 
-Take a look at some
-[*screenshots*](https://web.archive.org/web/20140404180353/http://sourceforge.net/apps/mediawiki/pycam/index.php?title=Screenshots)
-for a quick overview of the features. The [*list of
-features*](List-of-Features)
-gives you more details.
+- Take a look at some [*screenshots*](https://web.archive.org/web/20140404180353/http://sourceforge.net/apps/mediawiki/pycam/index.php?title=Screenshots)
+for a quick overview of the features. The [*list of features*](List-of-Features) gives you more details.
 
-See the [*big picture of
-processing*](https://web.archive.org/web/20140404180353/http://sourceforge.net/apps/mediawiki/pycam/index.php?title=BigPictureOfProcessing)
+- See the [*big picture of processing*](https://web.archive.org/web/20140404180353/http://sourceforge.net/apps/mediawiki/pycam/index.php?title=BigPictureOfProcessing)
 for the CNC workflow from design to the machine.
 
-Read the
-[*Installation*](https://web.archive.org/web/20140404180353/http://sourceforge.net/apps/mediawiki/pycam/index.php?title=Installation)
-instructions.
+- Read the [*Installation*](https://web.archive.org/web/20140404180353/http://sourceforge.net/apps/mediawiki/pycam/index.php?title=Installation) instructions.
 
-Read the [*User
-Manual*](https://web.archive.org/web/20140404180353/http://sourceforge.net/apps/mediawiki/pycam/index.php?title=User_Manual)
+- Read the [*User Manual*](https://web.archive.org/web/20140404180353/http://sourceforge.net/apps/mediawiki/pycam/index.php?title=User_Manual)
 for usage instructions.
 
-Watch some [*Videos
-Tutorials*](https://web.archive.org/web/20140404180353/http://vimeo.com/channels/pycam)
-in multiple languages. You are welcome to
-[*translate*](https://web.archive.org/web/20140404180353/http://sourceforge.net/apps/mediawiki/pycam/index.php?title=VideoTranslations)
-the subtitles to your native language!
+- Watch some [*Videos Tutorials*](http://vimeo.com/channels/pycam) in multiple languages. You are welcome to
+[*translate*](https://web.archive.org/web/20140404180353/http://sourceforge.net/apps/mediawiki/pycam/index.php?title=VideoTranslations) the subtitles to your native language!
 
-Join the [*mailing
-lists*](https://web.archive.org/web/20140404180353/http://sourceforge.net/mail/?group_id=237831)
-if you want to follow recent developments.
+- Join the [*mailing lists*](/http://sourceforge.net/mail/?group_id=237831) if you want to follow recent developments.
 
-Read our [*development blog*](http://fab.senselab.org/pycam) about interesting new features and plans.
+- Read our [*development blog*](http://fab.senselab.org/pycam) about interesting new features and plans.
 
-Check the
-[*FAQ*](https://web.archive.org/web/20140404180353/http://sourceforge.net/apps/mediawiki/pycam/index.php?title=FAQ)
+- Check the [*FAQ*](https://web.archive.org/web/20140404180353/http://sourceforge.net/apps/mediawiki/pycam/index.php?title=FAQ)
 section if are looking for answers.
 
 Look for [*alternative programs*](https://web.archive.org/web/20140404180353/http://sourceforge.net/apps/mediawiki/pycam/index.php?title=OtherPrograms) generating G-Code for CNC machining, if PyCAM should not fulfill your
