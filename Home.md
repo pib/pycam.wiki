@@ -16,7 +16,7 @@ for usage instructions.
 - Read our [*development blog*](http://fab.senselab.org/pycam) about interesting new features and plans.
 - Check the [*FAQ*](FAQ)
 section if are looking for answers.
-- Look for [*alternative programs*](https://web.archive.org/web/20140404180353/http://sourceforge.net/apps/mediawiki/pycam/index.php?title=OtherPrograms) generating G-Code for CNC machining, if PyCAM should not fulfill your
+- Look for [*alternative programs*](OtherPrograms) generating G-Code for CNC machining, if PyCAM should not fulfill your
 needs. In this case: please [*let us know, what's missing*](https://web.archive.org/web/20140404180353/http://sourceforge.net/apps/mediawiki/pycam/index.php?title=WantedFeatures)!
 - Add the features that you want to see in PyCAM to the
 [*wishlist*](https://web.archive.org/web/20140404180353/http://sourceforge.net/apps/mediawiki/pycam/index.php?title=WantedFeatures)
