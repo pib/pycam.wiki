@@ -12,7 +12,7 @@ for the CNC workflow from design to the machine.
 for usage instructions.
 - Watch some [*Videos Tutorials*](http://vimeo.com/channels/pycam) in multiple languages. You are welcome to
 [*translate*](https://web.archive.org/web/20140404180353/http://sourceforge.net/apps/mediawiki/pycam/index.php?title=VideoTranslations) the subtitles to your native language!
-- Join the [*mailing lists*](/http://sourceforge.net/mail/?group_id=237831) if you want to follow recent developments.
+- Join the [*mailing lists*](http://sourceforge.net/mail/?group_id=237831) if you want to follow recent developments.
 - Read our [*development blog*](http://fab.senselab.org/pycam) about interesting new features and plans.
 - Check the [*FAQ*](FAQ)
 section if are looking for answers.
@@ -35,7 +35,7 @@ A common workflow could look like this:
 6.  export the generated toolpaths to a file (in GCode format)
 
 The output (GCode) can be used for
-[*EMC²*](https://web.archive.org/web/20140404180353/http://linuxcnc.org/) and other machine controller software.
+[*EMC²*](http://linuxcnc.org/) and other machine controller software.
 
 Graphical User Interface 
 -------------------------
