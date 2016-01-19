@@ -46,7 +46,7 @@ stored in task settings file for later re-use. Read the [*User
 Manual*](https://web.archive.org/web/20140404180353/http://sourceforge.net/apps/mediawiki/pycam/index.php?title=User_Manual)
 for usage detais.
 
-The [*3D View*](https://web.archive.org/web/20140404180353/http://sourceforge.net/apps/mediawiki/pycam/index.php?title=3D_View)
+The [*3D View*](3D-View)
 is based on OpenGL. It is not strictly required for the operation. But
 it is very helpful for making sure that the result meets your
 expectations.
