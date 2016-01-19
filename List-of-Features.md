@@ -87,11 +87,8 @@ included in PyCAM.
 Toolpath handling 
 ------------------
 
--   [*crop
-    > toolpath*](https://web.archive.org/web/20130521163830/http://fab.senselab.org/en/blog/cropping-toolpaths-model-outline) to the outline of a model or to arbitrary 2D contours
-
--   [*clone a
-    > toolpath*](https://web.archive.org/web/20130521163830/http://fab.senselab.org/en/blog/cloning-toolpath-mass-production)  in a grid of columns and rows
+-   [*crop toolpath*](https://web.archive.org/web/20130521163830/http://fab.senselab.org/en/blog/cropping-toolpaths-model-outline) to the outline of a model or to arbitrary 2D contours
+-   [*clone a toolpath*](https://web.archive.org/web/20130521163830/http://fab.senselab.org/en/blog/cloning-toolpath-mass-production)  in a grid of columns and rows
 
 GCode is a common input format for machine control software (e.g.
 [*EMC²*](https://web.archive.org/web/20130521163830/http://linuxcnc.org/)).
@@ -107,9 +104,7 @@ Available Features:
 -   Safety height: z-value of the safe position above the object
 -   specify path precision vs. processing speed (*G61/G64*)
 -   specify the minimum step width for all three axes
-
 -   [**touch off and tool change**](https://web.archive.org/web/20130521163830/http://sourceforge.net/apps/mediawiki/pycam/index.php?title=TouchOff) operations
-
 -   export tool definitions to EMC2 (for improved visualization)
 
 ## GUI features
