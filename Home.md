@@ -7,7 +7,7 @@ full 3-axis 3D milling!**
 Take a look at some
 [*screenshots*](https://web.archive.org/web/20140404180353/http://sourceforge.net/apps/mediawiki/pycam/index.php?title=Screenshots)
 for a quick overview of the features. The [*list of
-features*](https://web.archive.org/web/20140404180353/http://sourceforge.net/apps/mediawiki/pycam/index.php?title=Features)
+features*](List-of-Features)
 gives you more details.
 
 See the [*big picture of
