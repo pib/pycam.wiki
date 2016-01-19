@@ -57,13 +57,8 @@ interface (e.g. for batch processing).
 
 Commandline Interface 
 ----------------------
+PyCAM supports non-interactive toolpath generation. This is useful for batch processing.
 
-PyCAM supports non-interactive toolpath generation. This is useful for
-batch processing.
-
-See some
-[*examples*](https://web.archive.org/web/20140404180353/http://sourceforge.net/apps/mediawiki/pycam/index.php?title=CommandlineExamples)
-for the commandline usage.
 
 Requirements 
 -------------
