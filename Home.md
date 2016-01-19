@@ -7,7 +7,7 @@ full 3-axis 3D milling!**
 for a quick overview of the features. The [*list of features*](List-of-Features) gives you more details.
 - See the [*big picture of processing*](https://web.archive.org/web/20140404180353/http://sourceforge.net/apps/mediawiki/pycam/index.php?title=BigPictureOfProcessing)
 for the CNC workflow from design to the machine.
-- Read the [*Installation*](https://web.archive.org/web/20140404180353/http://sourceforge.net/apps/mediawiki/pycam/index.php?title=Installation) instructions.
+- Read the [*Installation*](Installation) instructions.
 - Read the [*User Manual*](https://web.archive.org/web/20140404180353/http://sourceforge.net/apps/mediawiki/pycam/index.php?title=User_Manual)
 for usage instructions.
 - Watch some [*Videos Tutorials*](http://vimeo.com/channels/pycam) in multiple languages. You are welcome to
